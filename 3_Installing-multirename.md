@@ -32,8 +32,8 @@ Please use cygwin (http://cygwin.com). Native support will be in the future)
     (copy & past)
     cd /tmp
     wget https://github.com/flobee/multirename/blob/testing/deploy/multirename\
-    -1.2.3.tgz?raw=true -O multirename-1.2.3.tgz
-    tar -xf multirename-1.2.3.tgz
+    -1.2.4.tgz?raw=true -O multirename-1.2.4.tgz
+    tar -xf multirename-1.2.4.tgz
     chmod +x multirename.phar
     mv multirename.phar /usr/local/bin/multirename
     multirename --help
@@ -147,6 +147,6 @@ Drops files created within the make script
 
 Task for a new release of multirename or just updating the documentation. For 
 more please have a look in the [contributions section](#contributions) or at the
-[docs/](/flobee/multirename/tree/master/docs/CONTRIBUTE.txt)
+docs/](./tree/master/docs/CONTRIBUTE.txt)
 
 
