@@ -32,8 +32,8 @@ Please use cygwin (http://cygwin.com). Native support will be in the future)
     (copy & past)
     cd /tmp
     wget https://github.com/flobee/multirename/blob/testing/deploy/multirename\
-    -1.2.5.tgz?raw=true -O multirename-1.2.5.tgz
-    tar -xf multirename-1.2.5.tgz
+    -1.3.1.tgz?raw=true -O multirename-1.3.1.tgz
+    tar -xf multirename-1.3.1.tgz
     chmod +x multirename.phar
     mv multirename.phar /usr/local/bin/multirename
     multirename --help
