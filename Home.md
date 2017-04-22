@@ -2,7 +2,7 @@
 
 ## multirename - A shell program written in PHP
 
-### Version 1.4.1
+### Version 1.4.3
 
 This program is made to use as shell program and also for batch processing. 
 This means: If you have tonns of files to be renamed or have always new files 
