@@ -21,14 +21,14 @@ If you would like to add features or push some improvements: The unstable branch
 is basicly the entry point and the latest code base.
 Checkout the "unstable" branch create a new branch for your part to start in.
     
-    git clone https://github.com/flobee/multirename.git
+    git clone https://github.com/Multirename/multirename.git
     cd multirename
     ./helper/gitupdate.sh unstable
     git checkout -b yourNewBranch
 
 Note: You may also create own branches for the existing externals
 
-    cd external/<name>
+    cd externals/<name>
     git checkout -b yourNewBranch
 
 If tests exists and the function of fixed bugs, new features is verified it will
